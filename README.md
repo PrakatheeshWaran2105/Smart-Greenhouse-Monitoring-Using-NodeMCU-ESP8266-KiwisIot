@@ -1,11 +1,9 @@
 # Smart-Greenhouse-Monitoring-Using-NodeMCU-ESP8266-KiwisIot
 Smart Greenhouse Monitoring is an IoT-based project designed to monitor important environmental conditions inside a greenhouse.
-# Smart-Greenhouse-Monitoring-Using-ESP8266-and-KiwisIoT
 
 Smart Greenhouse Monitoring using NodeMCU ESP8266, DHT11, Soil Moisture Sensor, and LDR with LED and buzzer alerts and real-time IoT dashboard monitoring through KiwisIoT.
 
-## Project Link:
-👉 https://www.kiwisiot.com/
+
 
 ## Smart Greenhouse Monitoring Using ESP8266 and KiwisIoT
 
